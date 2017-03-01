@@ -15,7 +15,7 @@ By default Sanstone provides following dependencies:
 - `ServiceManager`
 - `PluginContainer` (of the plugin)
 - `PluginDefinition`: (of the plugin) 
-  - Changes in their values is reflected in the `PluginContainer` (only works during instance initialization).
+  - Changes in their values is reflected in the `PluginContainer` (don't work after instance initialization, and don't work in Scala and Kotlin `object`).
 - `Logger` (of the plugin)
 - `PluginContainer` of others plugins, plugin id should be provided in `@com.google.inject.name.Named` annotation.
 
