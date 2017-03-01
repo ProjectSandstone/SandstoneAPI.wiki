@@ -20,5 +20,24 @@ By default Sanstone provides following dependencies:
 
 ## Main class
 
-
 ```java
+import com.google.inject.Inject;
+
+import com.github.projectsandstone.api.Game;
+import com.github.projectsandstone.api.logging.Logger;
+import com.github.projectsandstone.api.plugin.Plugin;
+
+@Plugin(id = "com.mypackage.myplugin", version = "1.0")
+public class MyPlugin {
+    
+    private final Game game;
+    private final Logger logger; // Attention here, import Sandstone Logger class, not Java Logger class.
+    
+    @Inject
+    public MyPlugin(Game game, Logger logger) {
+        this.game = game;
+        this.logger = logger;
+    }
+    
+}
+```
